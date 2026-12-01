@@ -1,0 +1,420 @@
+{
+  "passed": true,
+  "godot_import_exit_code": 0,
+  "measurement": "Exported glTF and imported Godot AnimationPlayer/ArrayMesh skinning at each key and midpoint. Native metrics include both desktop and web. Flat drift includes controller travel. Fall is airborne.",
+  "sheets_per_character": [
+    "sheet_01_idle_face.png",
+    "sheet_02_walk_4phases.png",
+    "sheet_03_run_4phases.png",
+    "sheet_04_jump_stress.png"
+  ],
+  "characters": {
+    "hero_male_e": {
+      "passed": true,
+      "report": "hero_male_e/eval_report.json",
+      "desktop_bytes": 70581420,
+      "web_bytes": 32025740,
+      "triangles": 101046,
+      "bones": 53,
+      "smooth_shaded_pct": 100.0,
+      "hem_fold_edges": 0,
+      "open_skirt_edges": null,
+      "shell_checks": {},
+      "unnormalized": 0,
+      "over4": 0,
+      "bleed_pct": {
+        "cross_leg": 0.0,
+        "skirt_to_leg": null,
+        "hair_to_torso": 0.0
+      },
+      "raw_orm_red_mean": 0.0,
+      "occlusion_materials": {
+        "desktop": [],
+        "web": []
+      },
+      "opposed_shading_faces": 0,
+      "inconsistent_winding_edges": 0,
+      "nonorientable_components": 0,
+      "hand_cloth_crossing_frame_pairs": 0,
+      "thigh_to_outer_skirt_crossing_frames": null,
+      "sewn_gap_mm": 0.0,
+      "idle_knee_deg": [
+        12.2,
+        14.8
+      ],
+      "idle_sole_center_cm": [
+        24.0,
+        24.0
+      ],
+      "native_sample_hz": 768,
+      "native_max_stance_contact_mm": 0.6234,
+      "native_min_boot_mm": 0.33685,
+      "native_max_plant_drift_mm": 0.05201,
+      "native_max_rolling_step_mm": 0.02209,
+      "native_loop_error_mm": 0.0003952,
+      "native_loop_error_deg": 2.29e-05,
+      "max_loop_error_mm": 0.0,
+      "max_loop_error_deg": 0.0,
+      "clips": {
+        "Idle": {
+          "worst_stance_contact_mm": 0.5506,
+          "max_flat_plant_drift_mm": 0.00078,
+          "max_rolling_stance_step_mm": 0.00064,
+          "min_boot_height_mm": 0.54945
+        },
+        "Walk": {
+          "worst_stance_contact_mm": 0.57066,
+          "max_flat_plant_drift_mm": 0.05148,
+          "max_rolling_stance_step_mm": 0.00783,
+          "min_boot_height_mm": 0.36659
+        },
+        "Run": {
+          "worst_stance_contact_mm": 0.62341,
+          "max_flat_plant_drift_mm": 0.01018,
+          "max_rolling_stance_step_mm": 0.0221,
+          "min_boot_height_mm": 0.33699
+        },
+        "Jump": {
+          "worst_stance_contact_mm": 0.55023,
+          "max_flat_plant_drift_mm": 0.00169,
+          "max_rolling_stance_step_mm": 0.00056,
+          "min_boot_height_mm": 0.54014
+        },
+        "Fall": {
+          "worst_stance_contact_mm": null,
+          "max_flat_plant_drift_mm": null,
+          "max_rolling_stance_step_mm": null,
+          "min_boot_height_mm": 31.99889
+        }
+      }
+    },
+    "hero_female_b": {
+      "passed": true,
+      "report": "hero_female_b/eval_report.json",
+      "desktop_bytes": 74657492,
+      "web_bytes": 36361168,
+      "triangles": 119842,
+      "bones": 76,
+      "smooth_shaded_pct": 100.0,
+      "hem_fold_edges": 1856,
+      "open_skirt_edges": 0,
+      "shell_checks": {
+        "free_edges_at_thigh_reconstruction": 0,
+        "unbacked_hair_contact_edges_below_nape": 0
+      },
+      "unnormalized": 0,
+      "over4": 0,
+      "bleed_pct": {
+        "cross_leg": 0.0,
+        "skirt_to_leg": 0.0,
+        "hair_to_torso": 0.0
+      },
+      "raw_orm_red_mean": 0.0,
+      "occlusion_materials": {
+        "desktop": [],
+        "web": []
+      },
+      "opposed_shading_faces": 0,
+      "inconsistent_winding_edges": 0,
+      "nonorientable_components": 0,
+      "hand_cloth_crossing_frame_pairs": 0,
+      "thigh_to_outer_skirt_crossing_frames": 0,
+      "sewn_gap_mm": 0.0,
+      "idle_knee_deg": [
+        12.2,
+        14.8
+      ],
+      "idle_sole_center_cm": [
+        18.0,
+        18.0
+      ],
+      "native_sample_hz": 768,
+      "native_max_stance_contact_mm": 0.68252,
+      "native_min_boot_mm": 0.35312,
+      "native_max_plant_drift_mm": 0.02029,
+      "native_max_rolling_step_mm": 0.02452,
+      "native_loop_error_mm": 0.0001273,
+      "native_loop_error_deg": 1.71e-05,
+      "max_loop_error_mm": 0.0,
+      "max_loop_error_deg": 0.0,
+      "clips": {
+        "Idle": {
+          "worst_stance_contact_mm": 0.55042,
+          "max_flat_plant_drift_mm": 0.00071,
+          "max_rolling_stance_step_mm": 0.00058,
+          "min_boot_height_mm": 0.5494
+        },
+        "Walk": {
+          "worst_stance_contact_mm": 0.65178,
+          "max_flat_plant_drift_mm": 0.01995,
+          "max_rolling_stance_step_mm": 0.00784,
+          "min_boot_height_mm": 0.4546
+        },
+        "Run": {
+          "worst_stance_contact_mm": 0.68241,
+          "max_flat_plant_drift_mm": 0.00913,
+          "max_rolling_stance_step_mm": 0.02437,
+          "min_boot_height_mm": 0.35306
+        },
+        "Jump": {
+          "worst_stance_contact_mm": 0.55007,
+          "max_flat_plant_drift_mm": 0.00285,
+          "max_rolling_stance_step_mm": 0.00073,
+          "min_boot_height_mm": 0.53944
+        },
+        "Fall": {
+          "worst_stance_contact_mm": null,
+          "max_flat_plant_drift_mm": null,
+          "max_rolling_stance_step_mm": null,
+          "min_boot_height_mm": 31.99853
+        }
+      }
+    },
+    "hero_female_a": {
+      "passed": true,
+      "report": "hero_female_a/eval_report.json",
+      "desktop_bytes": 69754080,
+      "web_bytes": 34893208,
+      "triangles": 127571,
+      "bones": 71,
+      "smooth_shaded_pct": 100.0,
+      "hem_fold_edges": 1390,
+      "open_skirt_edges": 0,
+      "shell_checks": {
+        "free_edges_at_thigh_reconstruction": 0,
+        "unbacked_hair_contact_edges_below_nape": 0
+      },
+      "unnormalized": 0,
+      "over4": 0,
+      "bleed_pct": {
+        "cross_leg": 0.0,
+        "skirt_to_leg": 0.0,
+        "hair_to_torso": 0.0
+      },
+      "raw_orm_red_mean": 0.0,
+      "occlusion_materials": {
+        "desktop": [],
+        "web": []
+      },
+      "opposed_shading_faces": 0,
+      "inconsistent_winding_edges": 0,
+      "nonorientable_components": 0,
+      "hand_cloth_crossing_frame_pairs": 0,
+      "thigh_to_outer_skirt_crossing_frames": 0,
+      "sewn_gap_mm": 0.0,
+      "idle_knee_deg": [
+        11.5,
+        14.1
+      ],
+      "idle_sole_center_cm": [
+        16.0,
+        16.0
+      ],
+      "native_sample_hz": 768,
+      "native_max_stance_contact_mm": 0.67803,
+      "native_min_boot_mm": 0.38969,
+      "native_max_plant_drift_mm": 0.01945,
+      "native_max_rolling_step_mm": 0.0133,
+      "native_loop_error_mm": 5.37e-05,
+      "native_loop_error_deg": 1.67e-05,
+      "max_loop_error_mm": 0.0,
+      "max_loop_error_deg": 0.0,
+      "clips": {
+        "Idle": {
+          "worst_stance_contact_mm": 0.55071,
+          "max_flat_plant_drift_mm": 0.00064,
+          "max_rolling_stance_step_mm": 0.00068,
+          "min_boot_height_mm": 0.54944
+        },
+        "Walk": {
+          "worst_stance_contact_mm": 0.64949,
+          "max_flat_plant_drift_mm": 0.01895,
+          "max_rolling_stance_step_mm": 0.01272,
+          "min_boot_height_mm": 0.47216
+        },
+        "Run": {
+          "worst_stance_contact_mm": 0.67837,
+          "max_flat_plant_drift_mm": 0.00636,
+          "max_rolling_stance_step_mm": 0.01317,
+          "min_boot_height_mm": 0.38994
+        },
+        "Jump": {
+          "worst_stance_contact_mm": 0.55046,
+          "max_flat_plant_drift_mm": 0.00269,
+          "max_rolling_stance_step_mm": 0.00073,
+          "min_boot_height_mm": 0.53887
+        },
+        "Fall": {
+          "worst_stance_contact_mm": null,
+          "max_flat_plant_drift_mm": null,
+          "max_rolling_stance_step_mm": null,
+          "min_boot_height_mm": 31.99955
+        }
+      }
+    },
+    "hero_female_c": {
+      "passed": true,
+      "report": "hero_female_c/eval_report.json",
+      "desktop_bytes": 75629704,
+      "web_bytes": 37384720,
+      "triangles": 125882,
+      "bones": 71,
+      "smooth_shaded_pct": 100.0,
+      "hem_fold_edges": 2216,
+      "open_skirt_edges": 0,
+      "shell_checks": {
+        "free_edges_at_thigh_reconstruction": 0,
+        "unbacked_hair_contact_edges_below_nape": 0
+      },
+      "unnormalized": 0,
+      "over4": 0,
+      "bleed_pct": {
+        "cross_leg": 0.0,
+        "skirt_to_leg": 0.0,
+        "hair_to_torso": 0.0
+      },
+      "raw_orm_red_mean": 0.0,
+      "occlusion_materials": {
+        "desktop": [],
+        "web": []
+      },
+      "opposed_shading_faces": 0,
+      "inconsistent_winding_edges": 0,
+      "nonorientable_components": 0,
+      "hand_cloth_crossing_frame_pairs": 0,
+      "thigh_to_outer_skirt_crossing_frames": 0,
+      "sewn_gap_mm": 0.0,
+      "idle_knee_deg": [
+        11.7,
+        14.3
+      ],
+      "idle_sole_center_cm": [
+        16.0,
+        16.0
+      ],
+      "native_sample_hz": 768,
+      "native_max_stance_contact_mm": 0.6592,
+      "native_min_boot_mm": 0.38417,
+      "native_max_plant_drift_mm": 0.01716,
+      "native_max_rolling_step_mm": 0.01744,
+      "native_loop_error_mm": 0.0002989,
+      "native_loop_error_deg": 1.84e-05,
+      "max_loop_error_mm": 0.0,
+      "max_loop_error_deg": 0.0,
+      "clips": {
+        "Idle": {
+          "worst_stance_contact_mm": 0.55047,
+          "max_flat_plant_drift_mm": 0.00068,
+          "max_rolling_stance_step_mm": 0.0006,
+          "min_boot_height_mm": 0.5495
+        },
+        "Walk": {
+          "worst_stance_contact_mm": 0.60159,
+          "max_flat_plant_drift_mm": 0.01686,
+          "max_rolling_stance_step_mm": 0.00771,
+          "min_boot_height_mm": 0.48059
+        },
+        "Run": {
+          "worst_stance_contact_mm": 0.65907,
+          "max_flat_plant_drift_mm": 0.00687,
+          "max_rolling_stance_step_mm": 0.01763,
+          "min_boot_height_mm": 0.38408
+        },
+        "Jump": {
+          "worst_stance_contact_mm": 0.55076,
+          "max_flat_plant_drift_mm": 0.00194,
+          "max_rolling_stance_step_mm": 0.00059,
+          "min_boot_height_mm": 0.54029
+        },
+        "Fall": {
+          "worst_stance_contact_mm": null,
+          "max_flat_plant_drift_mm": null,
+          "max_rolling_stance_step_mm": null,
+          "min_boot_height_mm": 32.00024
+        }
+      }
+    },
+    "hero_female_d": {
+      "passed": true,
+      "report": "hero_female_d/eval_report.json",
+      "desktop_bytes": 71236120,
+      "web_bytes": 35659788,
+      "triangles": 126249,
+      "bones": 71,
+      "smooth_shaded_pct": 100.0,
+      "hem_fold_edges": 1084,
+      "open_skirt_edges": 0,
+      "shell_checks": {
+        "free_edges_at_thigh_reconstruction": 0,
+        "unbacked_hair_contact_edges_below_nape": 0
+      },
+      "unnormalized": 0,
+      "over4": 0,
+      "bleed_pct": {
+        "cross_leg": 0.0,
+        "skirt_to_leg": 0.0,
+        "hair_to_torso": 0.0
+      },
+      "raw_orm_red_mean": 0.0,
+      "occlusion_materials": {
+        "desktop": [],
+        "web": []
+      },
+      "opposed_shading_faces": 0,
+      "inconsistent_winding_edges": 0,
+      "nonorientable_components": 0,
+      "hand_cloth_crossing_frame_pairs": 0,
+      "thigh_to_outer_skirt_crossing_frames": 0,
+      "sewn_gap_mm": 0.0,
+      "idle_knee_deg": [
+        11.2,
+        13.8
+      ],
+      "idle_sole_center_cm": [
+        15.0,
+        15.0
+      ],
+      "native_sample_hz": 768,
+      "native_max_stance_contact_mm": 0.59662,
+      "native_min_boot_mm": 0.43031,
+      "native_max_plant_drift_mm": 0.00924,
+      "native_max_rolling_step_mm": 0.01274,
+      "native_loop_error_mm": 0.0002384,
+      "native_loop_error_deg": 1.41e-05,
+      "max_loop_error_mm": 0.0,
+      "max_loop_error_deg": 0.0,
+      "clips": {
+        "Idle": {
+          "worst_stance_contact_mm": 0.55065,
+          "max_flat_plant_drift_mm": 0.00063,
+          "max_rolling_stance_step_mm": 0.00066,
+          "min_boot_height_mm": 0.54961
+        },
+        "Walk": {
+          "worst_stance_contact_mm": 0.57264,
+          "max_flat_plant_drift_mm": 0.00732,
+          "max_rolling_stance_step_mm": 0.00325,
+          "min_boot_height_mm": 0.51773
+        },
+        "Run": {
+          "worst_stance_contact_mm": 0.59641,
+          "max_flat_plant_drift_mm": 0.00667,
+          "max_rolling_stance_step_mm": 0.01271,
+          "min_boot_height_mm": 0.43051
+        },
+        "Jump": {
+          "worst_stance_contact_mm": 0.55074,
+          "max_flat_plant_drift_mm": 0.00118,
+          "max_rolling_stance_step_mm": 0.00055,
+          "min_boot_height_mm": 0.54079
+        },
+        "Fall": {
+          "worst_stance_contact_mm": null,
+          "max_flat_plant_drift_mm": null,
+          "max_rolling_stance_step_mm": null,
+          "min_boot_height_mm": 31.99987
+        }
+      }
+    }
+  }
+}

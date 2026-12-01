@@ -1,0 +1,522 @@
+{
+  "asset": "hero_female_d.glb",
+  "sample_rate_hz": 24,
+  "intersection_measurement": "Strict triangle crossings above 0.02 mm of mutual plane straddle. Hand triangles have all three vertices predominantly assigned to hands or fingers. Exclude original cuff neighbours within 20 mm only for hand/jacket comparisons.",
+  "edge_measurement": "All modular mesh edges, largest elongation in mm. Gross stretching flag requires extension >20 mm and length more than twice bind. Counts are unique edges per clip.",
+  "hand_triangles": 2384,
+  "clips": {
+    "Fall": {
+      "sample_rate_hz": 24,
+      "samples": 61,
+      "hand_cloth": {
+        "Hero_Outer_Jacket": {
+          "frames": 0,
+          "max_pairs": 0,
+          "max_straddle_mm": 0.0
+        },
+        "Hero_Pleated_Skirt": {
+          "frames": 0,
+          "max_pairs": 0,
+          "max_straddle_mm": 0.0
+        }
+      },
+      "edge_strain": {
+        "Hero_Body_Skin": {
+          "max_extension_mm": 14.949370384216309,
+          "ratio_at_worst": 1.2418534755706787,
+          "frame": 53.0,
+          "joint_pair": [
+            "LeftUpperLeg",
+            "Hips"
+          ],
+          "bind_midpoint_m": [
+            -0.037029556930065155,
+            -0.03730850666761398,
+            0.9458290934562683
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Boots_Accessories": {
+          "max_extension_mm": 6.975544452667236,
+          "ratio_at_worst": 1.3530316352844238,
+          "frame": 52.0,
+          "joint_pair": [
+            "LeftFoot",
+            "LeftLowerLeg"
+          ],
+          "bind_midpoint_m": [
+            -0.028677793219685555,
+            -0.05351122468709946,
+            0.11606612801551819
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Hair": {
+          "max_extension_mm": 0.00022351741790771484,
+          "ratio_at_worst": 1.0000267028808594,
+          "frame": 28.0,
+          "joint_pair": [
+            "Head",
+            "Head"
+          ],
+          "bind_midpoint_m": [
+            0.011725188232958317,
+            -0.0920240581035614,
+            1.3648251295089722
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Outer_Jacket": {
+          "max_extension_mm": 4.623442649841309,
+          "ratio_at_worst": 1.0427321195602417,
+          "frame": 2.0,
+          "joint_pair": [
+            "Chest",
+            "UpperChest"
+          ],
+          "bind_midpoint_m": [
+            -0.06470881402492523,
+            -0.04576874151825905,
+            1.370168685913086
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Pleated_Skirt": {
+          "max_extension_mm": 8.422736167907715,
+          "ratio_at_worst": 1.3603761196136475,
+          "frame": 52.0,
+          "joint_pair": [
+            "Skirt_L_02",
+            "Skirt_BL_02"
+          ],
+          "bind_midpoint_m": [
+            -0.15030445158481598,
+            -0.014145881868898869,
+            0.9344693422317505
+          ],
+          "gross_edges": 0
+        }
+      },
+      "max_sewn_interface_gap_mm": {
+        "Hero_Body_Skin / Hero_Outer_Jacket": 0.0
+      },
+      "thigh_to_outer_skirt": {
+        "frames": 0,
+        "max_pairs": 0,
+        "max_straddle_mm": 0.0
+      }
+    },
+    "Jump": {
+      "sample_rate_hz": 24,
+      "samples": 22,
+      "hand_cloth": {
+        "Hero_Outer_Jacket": {
+          "frames": 0,
+          "max_pairs": 0,
+          "max_straddle_mm": 0.0
+        },
+        "Hero_Pleated_Skirt": {
+          "frames": 0,
+          "max_pairs": 0,
+          "max_straddle_mm": 0.0
+        }
+      },
+      "edge_strain": {
+        "Hero_Body_Skin": {
+          "max_extension_mm": 15.540148735046387,
+          "ratio_at_worst": 1.2513319253921509,
+          "frame": 7.0,
+          "joint_pair": [
+            "RightUpperLeg",
+            "Hips"
+          ],
+          "bind_midpoint_m": [
+            0.04368572682142258,
+            -0.039931658655405045,
+            0.9458290338516235
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Boots_Accessories": {
+          "max_extension_mm": 5.414012908935547,
+          "ratio_at_worst": 1.2740025520324707,
+          "frame": 11.0,
+          "joint_pair": [
+            "LeftFoot",
+            "LeftLowerLeg"
+          ],
+          "bind_midpoint_m": [
+            -0.028677793219685555,
+            -0.05351122468709946,
+            0.11606612801551819
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Hair": {
+          "max_extension_mm": 0.00021979212760925293,
+          "ratio_at_worst": 1.0000183582305908,
+          "frame": 16.0,
+          "joint_pair": [
+            "Head",
+            "Head"
+          ],
+          "bind_midpoint_m": [
+            -0.008851339109241962,
+            -0.06199834495782852,
+            1.338602900505066
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Outer_Jacket": {
+          "max_extension_mm": 5.135499000549316,
+          "ratio_at_worst": 1.0474647283554077,
+          "frame": 7.0,
+          "joint_pair": [
+            "Chest",
+            "UpperChest"
+          ],
+          "bind_midpoint_m": [
+            -0.06470881402492523,
+            -0.04576874151825905,
+            1.370168685913086
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Pleated_Skirt": {
+          "max_extension_mm": 13.041351318359375,
+          "ratio_at_worst": 1.5682295560836792,
+          "frame": 4.0,
+          "joint_pair": [
+            "Skirt_F_02",
+            "Skirt_FR_02"
+          ],
+          "bind_midpoint_m": [
+            0.021408040076494217,
+            0.11193733662366867,
+            0.8639935255050659
+          ],
+          "gross_edges": 0
+        }
+      },
+      "max_sewn_interface_gap_mm": {
+        "Hero_Body_Skin / Hero_Outer_Jacket": 0.0
+      },
+      "thigh_to_outer_skirt": {
+        "frames": 0,
+        "max_pairs": 0,
+        "max_straddle_mm": 0.0
+      }
+    },
+    "Run": {
+      "sample_rate_hz": 48,
+      "samples": 30,
+      "hand_cloth": {
+        "Hero_Outer_Jacket": {
+          "frames": 0,
+          "max_pairs": 0,
+          "max_straddle_mm": 0.0
+        },
+        "Hero_Pleated_Skirt": {
+          "frames": 0,
+          "max_pairs": 0,
+          "max_straddle_mm": 0.0
+        }
+      },
+      "edge_strain": {
+        "Hero_Body_Skin": {
+          "max_extension_mm": 22.671558380126953,
+          "ratio_at_worst": 1.3665575981140137,
+          "frame": 10.0,
+          "joint_pair": [
+            "LeftUpperLeg",
+            "Hips"
+          ],
+          "bind_midpoint_m": [
+            -0.048551805317401886,
+            -0.04197850078344345,
+            0.9458290934562683
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Boots_Accessories": {
+          "max_extension_mm": 9.402511596679688,
+          "ratio_at_worst": 1.4758601188659668,
+          "frame": 8.0,
+          "joint_pair": [
+            "LeftFoot",
+            "LeftLowerLeg"
+          ],
+          "bind_midpoint_m": [
+            -0.028677793219685555,
+            -0.05351122468709946,
+            0.11606612801551819
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Hair": {
+          "max_extension_mm": 0.00022677704691886902,
+          "ratio_at_worst": 1.0000301599502563,
+          "frame": 13.0,
+          "joint_pair": [
+            "Head",
+            "Head"
+          ],
+          "bind_midpoint_m": [
+            0.016639217734336853,
+            -0.066581591963768,
+            1.153729796409607
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Outer_Jacket": {
+          "max_extension_mm": 4.8584489822387695,
+          "ratio_at_worst": 1.2623324394226074,
+          "frame": 6.5,
+          "joint_pair": [
+            "Chest",
+            "Chest"
+          ],
+          "bind_midpoint_m": [
+            0.09116722643375397,
+            -0.03163829445838928,
+            1.316950798034668
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Pleated_Skirt": {
+          "max_extension_mm": 36.95167541503906,
+          "ratio_at_worst": 2.6100351810455322,
+          "frame": 10.0,
+          "joint_pair": [
+            "Skirt_F_02",
+            "Skirt_FR_02"
+          ],
+          "bind_midpoint_m": [
+            0.021408040076494217,
+            0.11193733662366867,
+            0.8639935255050659
+          ],
+          "gross_edges": 48
+        }
+      },
+      "max_sewn_interface_gap_mm": {
+        "Hero_Body_Skin / Hero_Outer_Jacket": 0.0
+      },
+      "thigh_to_outer_skirt": {
+        "frames": 0,
+        "max_pairs": 0,
+        "max_straddle_mm": 0.0
+      }
+    },
+    "Walk": {
+      "sample_rate_hz": 24,
+      "samples": 21,
+      "hand_cloth": {
+        "Hero_Outer_Jacket": {
+          "frames": 0,
+          "max_pairs": 0,
+          "max_straddle_mm": 0.0
+        },
+        "Hero_Pleated_Skirt": {
+          "frames": 0,
+          "max_pairs": 0,
+          "max_straddle_mm": 0.0
+        }
+      },
+      "edge_strain": {
+        "Hero_Body_Skin": {
+          "max_extension_mm": 15.657983779907227,
+          "ratio_at_worst": 1.2531609535217285,
+          "frame": 1.0,
+          "joint_pair": [
+            "LeftUpperLeg",
+            "Hips"
+          ],
+          "bind_midpoint_m": [
+            -0.048551805317401886,
+            -0.04197850078344345,
+            0.9458290934562683
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Boots_Accessories": {
+          "max_extension_mm": 5.579479217529297,
+          "ratio_at_worst": 1.282376766204834,
+          "frame": 11.0,
+          "joint_pair": [
+            "LeftFoot",
+            "LeftLowerLeg"
+          ],
+          "bind_midpoint_m": [
+            -0.028677793219685555,
+            -0.05351122468709946,
+            0.11606612801551819
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Hair": {
+          "max_extension_mm": 0.00021373853087425232,
+          "ratio_at_worst": 1.0000395774841309,
+          "frame": 2.0,
+          "joint_pair": [
+            "Head",
+            "Head"
+          ],
+          "bind_midpoint_m": [
+            -0.04315906763076782,
+            -0.05747319012880325,
+            1.297392725944519
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Outer_Jacket": {
+          "max_extension_mm": 2.4751555919647217,
+          "ratio_at_worst": 1.1336462497711182,
+          "frame": 11.0,
+          "joint_pair": [
+            "Chest",
+            "Chest"
+          ],
+          "bind_midpoint_m": [
+            0.09116722643375397,
+            -0.03163829445838928,
+            1.316950798034668
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Pleated_Skirt": {
+          "max_extension_mm": 20.843103408813477,
+          "ratio_at_worst": 1.9081625938415527,
+          "frame": 1.0,
+          "joint_pair": [
+            "Skirt_F_02",
+            "Skirt_FR_02"
+          ],
+          "bind_midpoint_m": [
+            0.021408040076494217,
+            0.11193733662366867,
+            0.8639935255050659
+          ],
+          "gross_edges": 0
+        }
+      },
+      "max_sewn_interface_gap_mm": {
+        "Hero_Body_Skin / Hero_Outer_Jacket": 0.0
+      },
+      "thigh_to_outer_skirt": {
+        "frames": 0,
+        "max_pairs": 0,
+        "max_straddle_mm": 0.0
+      }
+    },
+    "Idle": {
+      "sample_rate_hz": 24,
+      "samples": 61,
+      "hand_cloth": {
+        "Hero_Outer_Jacket": {
+          "frames": 0,
+          "max_pairs": 0,
+          "max_straddle_mm": 0.0
+        },
+        "Hero_Pleated_Skirt": {
+          "frames": 0,
+          "max_pairs": 0,
+          "max_straddle_mm": 0.0
+        }
+      },
+      "edge_strain": {
+        "Hero_Body_Skin": {
+          "max_extension_mm": 4.7192277908325195,
+          "ratio_at_worst": 1.0763561725616455,
+          "frame": 15.0,
+          "joint_pair": [
+            "RightUpperLeg",
+            "Hips"
+          ],
+          "bind_midpoint_m": [
+            0.03592795133590698,
+            -0.03629535809159279,
+            0.9458290338516235
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Boots_Accessories": {
+          "max_extension_mm": 1.5845186710357666,
+          "ratio_at_worst": 1.0801923274993896,
+          "frame": 45.0,
+          "joint_pair": [
+            "LeftFoot",
+            "LeftLowerLeg"
+          ],
+          "bind_midpoint_m": [
+            -0.028677793219685555,
+            -0.05351122468709946,
+            0.11606612801551819
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Hair": {
+          "max_extension_mm": 0.00022491440176963806,
+          "ratio_at_worst": 1.0000340938568115,
+          "frame": 30.0,
+          "joint_pair": [
+            "Head",
+            "Head"
+          ],
+          "bind_midpoint_m": [
+            0.019757483154535294,
+            -0.07213360071182251,
+            1.362688422203064
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Outer_Jacket": {
+          "max_extension_mm": 2.966113328933716,
+          "ratio_at_worst": 1.027414321899414,
+          "frame": 0.0,
+          "joint_pair": [
+            "Chest",
+            "UpperChest"
+          ],
+          "bind_midpoint_m": [
+            -0.06470881402492523,
+            -0.04576874151825905,
+            1.370168685913086
+          ],
+          "gross_edges": 0
+        },
+        "Hero_Pleated_Skirt": {
+          "max_extension_mm": 3.7220678329467773,
+          "ratio_at_worst": 1.1621756553649902,
+          "frame": 15.0,
+          "joint_pair": [
+            "Skirt_F_02",
+            "Skirt_FR_02"
+          ],
+          "bind_midpoint_m": [
+            0.021408040076494217,
+            0.11193733662366867,
+            0.8639935255050659
+          ],
+          "gross_edges": 0
+        }
+      },
+      "max_sewn_interface_gap_mm": {
+        "Hero_Body_Skin / Hero_Outer_Jacket": 0.0
+      },
+      "thigh_to_outer_skirt": {
+        "frames": 0,
+        "max_pairs": 0,
+        "max_straddle_mm": 0.0
+      }
+    }
+  },
+  "thigh_exterior_measurement": {
+    "scope": "Generated bare-thigh skin swatch rings from cut to the start of the shorts, against outward-facing skirt triangles below the sewn waist and above the bottom fold. Mutual plane straddle >0.02 mm. Run sampled at 48 Hz including the camera's finger close-up.",
+    "skin_triangles": 752,
+    "outer_skirt_triangles": 17619
+  },
+  "sewn_interface_points": {
+    "Hero_Body_Skin / Hero_Outer_Jacket": 552
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "sample_rate_hz": 768,
+  "measurement": "Native Godot AnimationPlayer.seek evaluated on the imported scene without avatar overlays. Native ArrayMesh boot vertices, weights and Skin binds are skinned with Skeleton3D global poses. Stance windows and horizontal controller travel come from the authored clip.",
+  "variants": {
+    "desktop": {
+      "native_boot_vertices": 9624,
+      "distinct_deform_trajectories": 2696,
+      "clips": {
+        "Idle": {
+          "max_native_track_keys": 961,
+          "samples": 1921,
+          "native_duration_seconds": 2.5,
+          "min_boot_height_mm": 0.5496964795463967,
+          "stance_samples": 3842,
+          "worst_stance_contact_mm": 0.5504095818162751,
+          "max_flat_plant_drift_mm": 0.0006654363655201029,
+          "max_rolling_stance_step_mm": 0.0005912856469889834,
+          "native_endpoint_position_mm": 0.000298860243219679,
+          "native_endpoint_rotation_deg": 1.83908469350914e-05,
+          "endpoint_bones": 71
+        },
+        "Walk": {
+          "max_native_track_keys": 305,
+          "samples": 609,
+          "native_duration_seconds": 0.791666686534882,
+          "min_boot_height_mm": 0.48043210177360285,
+          "stance_samples": 648,
+          "worst_stance_contact_mm": 0.6013506421826164,
+          "max_flat_plant_drift_mm": 0.017163390199263464,
+          "max_rolling_stance_step_mm": 0.0074923637369085265,
+          "native_endpoint_position_mm": 0.000225495483618943,
+          "native_endpoint_rotation_deg": 1.07994774444913e-05,
+          "endpoint_bones": 71
+        },
+        "Run": {
+          "max_native_track_keys": 241,
+          "samples": 481,
+          "native_duration_seconds": 0.625,
+          "min_boot_height_mm": 0.38416809136901375,
+          "stance_samples": 255,
+          "worst_stance_contact_mm": 0.6592041762796819,
+          "max_flat_plant_drift_mm": 0.00981755134214461,
+          "max_rolling_stance_step_mm": 0.017436877226730256,
+          "native_endpoint_position_mm": 9.31322574615479e-07,
+          "native_endpoint_rotation_deg": 1.18610022763146e-05,
+          "endpoint_bones": 71
+        },
+        "Jump": {
+          "max_native_track_keys": 337,
+          "samples": 673,
+          "native_duration_seconds": 0.875,
+          "min_boot_height_mm": 0.5404724924825098,
+          "stance_samples": 248,
+          "worst_stance_contact_mm": 0.5508280857366034,
+          "max_flat_plant_drift_mm": 0.001863110813403593,
+          "max_rolling_stance_step_mm": 0.0006391488681753531
+        },
+        "Fall": {
+          "max_native_track_keys": 961,
+          "samples": 1921,
+          "native_duration_seconds": 2.5,
+          "min_boot_height_mm": 32.000424917389665,
+          "stance_samples": 0,
+          "worst_stance_contact_mm": null,
+          "max_flat_plant_drift_mm": null,
+          "max_rolling_stance_step_mm": null,
+          "native_endpoint_position_mm": 1.86264514923096e-05,
+          "native_endpoint_rotation_deg": 1.52861842576598e-05,
+          "endpoint_bones": 71
+        }
+      },
+      "checks": {
+        "ground": true,
+        "contact": true,
+        "flat_plant": true,
+        "rolling_stance": true,
+        "loop_closure": true
+      },
+      "passed": true
+    },
+    "web": {
+      "native_boot_vertices": 9624,
+      "distinct_deform_trajectories": 2696,
+      "clips": {
+        "Idle": {
+          "max_native_track_keys": 961,
+          "samples": 1921,
+          "native_duration_seconds": 2.5,
+          "min_boot_height_mm": 0.5496964795463967,
+          "stance_samples": 3842,
+          "worst_stance_contact_mm": 0.5504095818162751,
+          "max_flat_plant_drift_mm": 0.0006654363655201029,
+          "max_rolling_stance_step_mm": 0.0005912856469889834,
+          "native_endpoint_position_mm": 0.000298860243219679,
+          "native_endpoint_rotation_deg": 1.83908469350914e-05,
+          "endpoint_bones": 71
+        },
+        "Walk": {
+          "max_native_track_keys": 305,
+          "samples": 609,
+          "native_duration_seconds": 0.791666686534882,
+          "min_boot_height_mm": 0.48043210177360285,
+          "stance_samples": 648,
+          "worst_stance_contact_mm": 0.6013506421826164,
+          "max_flat_plant_drift_mm": 0.017163390199263464,
+          "max_rolling_stance_step_mm": 0.0074923637369085265,
+          "native_endpoint_position_mm": 0.000225495483618943,
+          "native_endpoint_rotation_deg": 1.07994774444913e-05,
+          "endpoint_bones": 71
+        },
+        "Run": {
+          "max_native_track_keys": 241,
+          "samples": 481,
+          "native_duration_seconds": 0.625,
+          "min_boot_height_mm": 0.38416809136901375,
+          "stance_samples": 255,
+          "worst_stance_contact_mm": 0.6592041762796819,
+          "max_flat_plant_drift_mm": 0.00981755134214461,
+          "max_rolling_stance_step_mm": 0.017436877226730256,
+          "native_endpoint_position_mm": 9.31322574615479e-07,
+          "native_endpoint_rotation_deg": 1.18610022763146e-05,
+          "endpoint_bones": 71
+        },
+        "Jump": {
+          "max_native_track_keys": 337,
+          "samples": 673,
+          "native_duration_seconds": 0.875,
+          "min_boot_height_mm": 0.5404724924825098,
+          "stance_samples": 248,
+          "worst_stance_contact_mm": 0.5508280857366034,
+          "max_flat_plant_drift_mm": 0.001863110813403593,
+          "max_rolling_stance_step_mm": 0.0006391488681753531
+        },
+        "Fall": {
+          "max_native_track_keys": 961,
+          "samples": 1921,
+          "native_duration_seconds": 2.5,
+          "min_boot_height_mm": 32.000424917389665,
+          "stance_samples": 0,
+          "worst_stance_contact_mm": null,
+          "max_flat_plant_drift_mm": null,
+          "max_rolling_stance_step_mm": null,
+          "native_endpoint_position_mm": 1.86264514923096e-05,
+          "native_endpoint_rotation_deg": 1.52861842576598e-05,
+          "endpoint_bones": 71
+        }
+      },
+      "checks": {
+        "ground": true,
+        "contact": true,
+        "flat_plant": true,
+        "rolling_stance": true,
+        "loop_closure": true
+      },
+      "passed": true
+    }
+  },
+  "passed": true
+}

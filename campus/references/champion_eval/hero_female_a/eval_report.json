@@ -1,0 +1,499 @@
+{
+  "character": "hero_female_a",
+  "source": "references/hero_female_a/hunyuan_v36_2m_8k_raw.glb",
+  "desktop": "godot/assets/hero_female_a.glb",
+  "web": "godot/assets/hero_female_a_web.glb",
+  "height_m": 1.7200002321761938,
+  "bones": 71,
+  "missing_bones": [],
+  "unexpected_optional_bones": [],
+  "raw_orm_red_mean": 0.0,
+  "variants": {
+    "desktop": {
+      "image_dimensions": [
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ],
+        [
+          4096,
+          4096
+        ]
+      ],
+      "textures_correct": true,
+      "occlusion_materials": [],
+      "ao_safe": true,
+      "cloth_settings": {
+        "Mat_Outer_Jacket": {
+          "metallic_factor": 0.03999999910593033,
+          "sheen_tint": [
+            0.07461176812648773,
+            0.06736470013856888,
+            0.0709882378578186
+          ]
+        },
+        "Mat_Pleated_Skirt": {
+          "metallic_factor": 0.03999999910593033,
+          "sheen_tint": [
+            0.07340392470359802,
+            0.06857255101203918,
+            0.07581960409879684
+          ]
+        }
+      },
+      "matte_cloth": true,
+      "pbr_complete": true
+    },
+    "web": {
+      "image_dimensions": [
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          2048,
+          2048
+        ]
+      ],
+      "textures_correct": true,
+      "occlusion_materials": [],
+      "ao_safe": true,
+      "cloth_settings": {
+        "Mat_Outer_Jacket": {
+          "metallic_factor": 0.03999999910593033,
+          "sheen_tint": [
+            0.07461176812648773,
+            0.06736470013856888,
+            0.0709882378578186
+          ]
+        },
+        "Mat_Pleated_Skirt": {
+          "metallic_factor": 0.03999999910593033,
+          "sheen_tint": [
+            0.07340392470359802,
+            0.06857255101203918,
+            0.07581960409879684
+          ]
+        }
+      },
+      "matte_cloth": true,
+      "pbr_complete": true
+    }
+  },
+  "components": {
+    "Hero_Body_Skin": {
+      "vertices": 25565,
+      "triangles": 17353,
+      "material": "Mat_Body_Skin",
+      "faces_opposed_to_shading_normals": 0
+    },
+    "Hero_Boots_Accessories": {
+      "vertices": 14643,
+      "triangles": 9644,
+      "material": "Mat_Boots_Accessories",
+      "faces_opposed_to_shading_normals": 0
+    },
+    "Hero_Hair": {
+      "vertices": 72810,
+      "triangles": 47914,
+      "material": "Mat_Hair",
+      "faces_opposed_to_shading_normals": 0
+    },
+    "Hero_Outer_Jacket": {
+      "vertices": 54272,
+      "triangles": 29936,
+      "material": "Mat_Outer_Jacket",
+      "faces_opposed_to_shading_normals": 0
+    },
+    "Hero_Pleated_Skirt": {
+      "vertices": 51745,
+      "triangles": 22724,
+      "material": "Mat_Pleated_Skirt",
+      "faces_opposed_to_shading_normals": 0
+    }
+  },
+  "triangles": 127571,
+  "weights": {
+    "vertices": 219035,
+    "unnormalized_verts": 0,
+    "over4_influence_verts": 0,
+    "cross_leg_vertices": 0,
+    "cross_leg_tested": 18117,
+    "cross_leg_bleed_pct": 0.0,
+    "hair_to_torso_vertices": 0,
+    "hair_to_torso_bleed_pct": 0.0,
+    "skirt_to_leg_vertices": 0,
+    "skirt_to_leg_bleed_pct": 0.0
+  },
+  "finger_vertices_above_5pct": {
+    "LeftIndexProximal": 79,
+    "LeftIndexIntermediate": 40,
+    "LeftIndexDistal": 47,
+    "LeftLittleProximal": 71,
+    "LeftLittleIntermediate": 36,
+    "LeftLittleDistal": 46,
+    "LeftMiddleProximal": 104,
+    "LeftMiddleIntermediate": 54,
+    "LeftMiddleDistal": 45,
+    "LeftRingProximal": 101,
+    "LeftRingIntermediate": 61,
+    "LeftRingDistal": 57,
+    "LeftThumbProximal": 95,
+    "LeftThumbIntermediate": 64,
+    "LeftThumbDistal": 48,
+    "RightIndexProximal": 124,
+    "RightIndexIntermediate": 69,
+    "RightIndexDistal": 60,
+    "RightLittleProximal": 99,
+    "RightLittleIntermediate": 58,
+    "RightLittleDistal": 36,
+    "RightMiddleProximal": 127,
+    "RightMiddleIntermediate": 55,
+    "RightMiddleDistal": 51,
+    "RightRingProximal": 115,
+    "RightRingIntermediate": 35,
+    "RightRingDistal": 46,
+    "RightThumbProximal": 120,
+    "RightThumbIntermediate": 51,
+    "RightThumbDistal": 47
+  },
+  "coincident_component_interfaces": {
+    "Hero_Body_Skin / Hero_Boots_Accessories": {
+      "shared_positions": 59,
+      "mean_weight_L1": 0.0,
+      "max_weight_L1": 0.0
+    },
+    "Hero_Body_Skin / Hero_Hair": {
+      "shared_positions": 750,
+      "mean_weight_L1": 0.4638922131493261,
+      "max_weight_L1": 2.000000089406967
+    },
+    "Hero_Body_Skin / Hero_Outer_Jacket": {
+      "shared_positions": 1236,
+      "mean_weight_L1": 0.0,
+      "max_weight_L1": 0.0
+    },
+    "Hero_Hair / Hero_Outer_Jacket": {
+      "shared_positions": 1355,
+      "mean_weight_L1": 2.000000010197064,
+      "max_weight_L1": 2.0000001173466444
+    }
+  },
+  "motion": {
+    "Idle": {
+      "keys": 961,
+      "floor_sample_hz": 768,
+      "min_boot_height_mm": 0.5494410325132933,
+      "stance_samples": 3842,
+      "worst_stance_contact_mm": 0.5507079306475021,
+      "max_flat_plant_drift_mm": 0.0006428713948775564,
+      "max_rolling_stance_step_mm": 0.0006793473376221853,
+      "rolling_step_intervals": 1920,
+      "loop": true,
+      "endpoint_position_mm": 3.1031676915590914e-14,
+      "endpoint_rotation_deg": 7.21826517081601e-14,
+      "knee_flexion_deg": [
+        11.500096845994715,
+        14.100145743872092
+      ],
+      "ankle_width_cm": [
+        16.169511514717367,
+        16.169530956023383
+      ],
+      "sole_center_width_cm": [
+        16.000007656483756,
+        16.00002772064076
+      ]
+    },
+    "Walk": {
+      "keys": 321,
+      "floor_sample_hz": 768,
+      "min_boot_height_mm": 0.4721550589885651,
+      "stance_samples": 680,
+      "worst_stance_contact_mm": 0.6494931652043076,
+      "max_flat_plant_drift_mm": 0.01894836137817432,
+      "max_rolling_stance_step_mm": 0.012716888414885854,
+      "rolling_step_intervals": 338,
+      "loop": true,
+      "endpoint_position_mm": 3.7904402627041595e-13,
+      "endpoint_rotation_deg": 6.648804833755943e-14
+    },
+    "Run": {
+      "keys": 249,
+      "floor_sample_hz": 768,
+      "min_boot_height_mm": 0.3899444546902239,
+      "stance_samples": 263,
+      "worst_stance_contact_mm": 0.6783697229266359,
+      "max_flat_plant_drift_mm": 0.006359003890553089,
+      "max_rolling_stance_step_mm": 0.013165414789039973,
+      "rolling_step_intervals": 130,
+      "loop": true,
+      "endpoint_position_mm": 5.551115123125783e-14,
+      "endpoint_rotation_deg": 4.545523413979364e-14
+    },
+    "Jump": {
+      "keys": 337,
+      "floor_sample_hz": 768,
+      "min_boot_height_mm": 0.5388734287784602,
+      "stance_samples": 248,
+      "worst_stance_contact_mm": 0.5504630968094851,
+      "max_flat_plant_drift_mm": 0.0026867340495730597,
+      "max_rolling_stance_step_mm": 0.000729273265808349,
+      "rolling_step_intervals": 122,
+      "loop": false,
+      "endpoint_position_mm": 121.35803735804186,
+      "endpoint_rotation_deg": 17.942417583230284
+    },
+    "Fall": {
+      "keys": 961,
+      "floor_sample_hz": 768,
+      "min_boot_height_mm": 31.999550877908614,
+      "stance_samples": 0,
+      "worst_stance_contact_mm": null,
+      "max_flat_plant_drift_mm": null,
+      "max_rolling_stance_step_mm": null,
+      "rolling_step_intervals": 0,
+      "loop": true,
+      "endpoint_position_mm": 3.3794621717392117e-13,
+      "endpoint_rotation_deg": 7.143095797574616e-14
+    }
+  },
+  "geometry": {
+    "smooth_shaded_faces": 127571,
+    "total_faces": 127571,
+    "smooth_shaded_pct": 100.0,
+    "source": "references/hero_female_a/hunyuan_v36_2m_8k_raw.glb",
+    "surface": "UV-preserving welded source",
+    "eye_symmetry": false,
+    "garment_fit": {
+      "boot_top": 0.7430400000000006,
+      "neck": 1.5131255172413793,
+      "waist": 1.0818800000000002,
+      "hem": 0.88408,
+      "cut": 0.85656
+    },
+    "original_skirt_infill_removed": 3900,
+    "shell_checks": {
+      "free_edges_at_thigh_reconstruction": 0,
+      "unbacked_hair_contact_edges_below_nape": 0
+    },
+    "cut_ring_vertices": [
+      58,
+      62
+    ],
+    "hem_fold_edges": 1390,
+    "hem_uv_faces_repaired": 0,
+    "skirt_open_edges": 0,
+    "posterior_contact_edges_backed": {
+      "Hero_Body_Skin": 16,
+      "Hero_Hair": 1427,
+      "Hero_Outer_Jacket": 1411
+    },
+    "orm_red_mean": 0.0,
+    "occlusion_enabled": false,
+    "components": [
+      {
+        "name": "Hero_Body_Skin",
+        "material": "Mat_Body_Skin",
+        "tris": 17353,
+        "verts": 9649
+      },
+      {
+        "name": "Hero_Hair",
+        "material": "Mat_Hair",
+        "tris": 47914,
+        "verts": 24251
+      },
+      {
+        "name": "Hero_Outer_Jacket",
+        "material": "Mat_Outer_Jacket",
+        "tris": 29936,
+        "verts": 15505
+      },
+      {
+        "name": "Hero_Pleated_Skirt",
+        "material": "Mat_Pleated_Skirt",
+        "tris": 22724,
+        "verts": 11634
+      },
+      {
+        "name": "Hero_Boots_Accessories",
+        "material": "Mat_Boots_Accessories",
+        "tris": 9644,
+        "verts": 4896
+      }
+    ],
+    "textures": {
+      "albedo": [
+        4096,
+        4096
+      ],
+      "orm": [
+        4096,
+        4096
+      ],
+      "normal": [
+        4096,
+        4096
+      ]
+    },
+    "winding_diagnostic": {
+      "prepared_welded_surface": {
+        "same_direction_two_face_edges": 1,
+        "smaller_orientable_patch_faces": 2,
+        "smaller_orientable_patch_area_mm2": 0.873,
+        "nonorientable_components": 0,
+        "conflicting_edges_in_nonorientable_components": 0
+      },
+      "orientation_repairs": {
+        "Hero_Body_Skin": {
+          "winding_repaired_faces": 10,
+          "split_original_junctions": 0
+        },
+        "Hero_Hair": {
+          "winding_repaired_faces": 5,
+          "split_original_junctions": 1
+        },
+        "Hero_Outer_Jacket": {
+          "winding_repaired_faces": 11,
+          "split_original_junctions": 0
+        },
+        "Hero_Pleated_Skirt": {
+          "winding_repaired_faces": 0,
+          "split_original_junctions": 0
+        },
+        "Hero_Boots_Accessories": {
+          "winding_repaired_faces": 0,
+          "split_original_junctions": 0
+        }
+      },
+      "modular_surfaces": {
+        "Hero_Body_Skin": {
+          "same_direction_two_face_edges": 0,
+          "smaller_orientable_patch_faces": 0,
+          "smaller_orientable_patch_area_mm2": 0.0,
+          "nonorientable_components": 0,
+          "conflicting_edges_in_nonorientable_components": 0
+        },
+        "Hero_Hair": {
+          "same_direction_two_face_edges": 0,
+          "smaller_orientable_patch_faces": 0,
+          "smaller_orientable_patch_area_mm2": 0.0,
+          "nonorientable_components": 0,
+          "conflicting_edges_in_nonorientable_components": 0
+        },
+        "Hero_Outer_Jacket": {
+          "same_direction_two_face_edges": 0,
+          "smaller_orientable_patch_faces": 0,
+          "smaller_orientable_patch_area_mm2": 0.0,
+          "nonorientable_components": 0,
+          "conflicting_edges_in_nonorientable_components": 0
+        },
+        "Hero_Pleated_Skirt": {
+          "same_direction_two_face_edges": 0,
+          "smaller_orientable_patch_faces": 0,
+          "smaller_orientable_patch_area_mm2": 0.0,
+          "nonorientable_components": 0,
+          "conflicting_edges_in_nonorientable_components": 0
+        },
+        "Hero_Boots_Accessories": {
+          "same_direction_two_face_edges": 0,
+          "smaller_orientable_patch_faces": 0,
+          "smaller_orientable_patch_area_mm2": 0.0,
+          "nonorientable_components": 0,
+          "conflicting_edges_in_nonorientable_components": 0
+        }
+      }
+    }
+  },
+  "checks": {
+    "skeleton": true,
+    "finger_support": true,
+    "parts": true,
+    "materials_per_part": true,
+    "height": true,
+    "closed_skirt": true,
+    "hair_back": true,
+    "shading_normals": true,
+    "shell_winding": true,
+    "weights": true,
+    "bleed": true,
+    "pbr": true,
+    "identical_web_rig": true,
+    "clips": true,
+    "loops": true,
+    "feet_clear": true,
+    "sole_contact": true,
+    "no_sliding": true,
+    "hand_clearance": true,
+    "thigh_clearance": true,
+    "sewn_interfaces": true,
+    "godot_motion": true,
+    "godot_scene": true
+  },
+  "deformation": {
+    "detail": "deformation.json",
+    "sample_rate_hz": 24,
+    "hand_cloth_crossing_frame_pairs": 0,
+    "thigh_to_outer_skirt_crossing_frames": 0,
+    "max_sewn_interface_gap_mm": 0.0,
+    "gross_edge_counts": {
+      "Fall": {
+        "Hero_Body_Skin": 0,
+        "Hero_Boots_Accessories": 0,
+        "Hero_Hair": 0,
+        "Hero_Outer_Jacket": 0,
+        "Hero_Pleated_Skirt": 0
+      },
+      "Jump": {
+        "Hero_Body_Skin": 0,
+        "Hero_Boots_Accessories": 0,
+        "Hero_Hair": 0,
+        "Hero_Outer_Jacket": 0,
+        "Hero_Pleated_Skirt": 0
+      },
+      "Run": {
+        "Hero_Body_Skin": 0,
+        "Hero_Boots_Accessories": 0,
+        "Hero_Hair": 0,
+        "Hero_Outer_Jacket": 0,
+        "Hero_Pleated_Skirt": 0
+      },
+      "Walk": {
+        "Hero_Body_Skin": 0,
+        "Hero_Boots_Accessories": 0,
+        "Hero_Hair": 0,
+        "Hero_Outer_Jacket": 0,
+        "Hero_Pleated_Skirt": 0
+      },
+      "Idle": {
+        "Hero_Body_Skin": 0,
+        "Hero_Boots_Accessories": 0,
+        "Hero_Hair": 0,
+        "Hero_Outer_Jacket": 0,
+        "Hero_Pleated_Skirt": 0
+      }
+    }
+  },
+  "native_motion": {
+    "detail": "native_motion.json",
+    "sample_rate_hz": 768,
+    "passed": true
+  }
+}
