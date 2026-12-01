@@ -84,6 +84,12 @@ func _ready():
 	campus_agent=preload("res://scripts/campus_agent.gd").new()
 	campus_agent.game=self;campus_agent.name="CampusGuideAgent";add_child(campus_agent)
 	if "--release-smoke-test" in OS.get_cmdline_user_args():preload("res://scripts/release_smoke.gd").run(self)
+	if "--hero-showcase" in OS.get_cmdline_user_args():preload("res://scripts/hero_showcase_qa.gd").run(self)
+	if "--skirt-diag" in OS.get_cmdline_user_args():preload("res://scripts/skirt_diag_qa.gd").run(self)
+	for arg in OS.get_cmdline_user_args():
+		if arg.begins_with("--character-reel="):
+			preload("res://scripts/character_reel_recorder.gd").run(self)
+			break
 
 func add_visit_opening(outline:PackedVector2Array,bottom:float,top:float,label:String)->bool:
 	return campus_visits!=null and campus_visits.replace_shell(outline,bottom,top,label)
@@ -139,6 +145,12 @@ func setup_hud():
 		button.pressed.connect(func():player.set_free_camera(choice=="自由相机");Input.mouse_mode=Input.MOUSE_MODE_CAPTURED)
 		controls.add_child(button);control_buttons.append(button)
 	var copy=Button.new();copy.text="复制中心坐标";copy.pressed.connect(func():locator.copy_position());controls.add_child(copy)
+	var switch_char=Button.new();switch_char.text="切换角色(F6)";switch_char.focus_mode=Control.FOCUS_NONE
+	switch_char.pressed.connect(func():
+		if player and player.avatar and player.avatar.has_method("cycle_character"):
+			player.avatar.cycle_character(1)
+		Input.mouse_mode=Input.MOUSE_MODE_CAPTURED)
+	controls.add_child(switch_char)
 	var destinations=OptionButton.new()
 	# The region menu must not activate on the player's Space jump key.
 	destinations.focus_mode=Control.FOCUS_NONE
@@ -153,7 +165,7 @@ func setup_hud():
 			[Vector3(97.6,.16,713.3),Vector3(165,28,707)]]
 		player.set_view(locations[i][0],locations[i][1]);Input.mouse_mode=Input.MOUSE_MODE_CAPTURED)
 	var interaction := "    E 开关门／交谈" if campus_visits else ""
-	var help=label("WASD 移动    Shift 加速    Space 跳跃    V 人物／自由相机    Q/E 自由相机升降"+interaction+
+	var help=label("WASD 移动    Shift 加速    Space 跳跃    F6 切换角色    V 人物／自由相机    Q/E 自由相机升降"+interaction+
 		"\nTab 第一／第三人称    Esc 释放鼠标    R 北门    2—9 区域跳转    C 坐标    F 界面    F12 截图+坐标记录",14,Color("edf1df"))
 	help.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_LEFT);help.position=Vector2(28,-64);root.add_child(help)
 
@@ -180,8 +192,9 @@ func _process(dt):
 	for i in range(control_buttons.size()):control_buttons[i].set_pressed_no_signal(player.free_camera if i==1 else not player.free_camera)
 	if player.free_camera:
 		mode_label.text="自由相机 · %.1f m/s · %s · %d FPS"%[player.fly_speed,"流畅" if balanced else "精细",Engine.get_frames_per_second()];return
-	mode_label.text="%s · %s · %.1f m/s   |   %s   |   %d FPS"%[
-		"第三人称" if player.third_person else "第一人称",
+	var char_tag: String = (" · " + player.avatar.get_character_label()) if player.avatar.has_method("get_character_label") else ""
+	mode_label.text="%s%s · %s · %.1f m/s   |   %s   |   %d FPS"%[
+		"第三人称" if player.third_person else "第一人称",char_tag,
 		{"idle":"站立","walk":"行走","run":"跑步","jump":"起跳","fall":"下落"}[player.avatar.locomotion],
 		Vector2(player.velocity.x,player.velocity.z).length(),"流畅" if balanced else "精细",Engine.get_frames_per_second()]
 	if Input.mouse_mode!=Input.MOUSE_MODE_CAPTURED:mode_label.text+="\n单击画面开始操控"

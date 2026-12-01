@@ -75,3 +75,27 @@ campus/godot/web/npc_animations/*.res
 /campus/references/Photographic_data/公共素材/校园地图/东区模型核对/手工检查.jpg
 /campus/references/Photographic_data/公共素材/贴图/天空参考/sky-source.jpg
 /campus/references/library_art_history/南门双风格/写实校园/sky-source.jpg
+
+# Auto-extracted textures beside self-contained AAA hero GLBs (recreated on Godot --import)
+campus/godot/assets/hero_*_*.png
+campus/godot/assets/hero_*_*.png.import
+
+# Bulky raw 3D masters (>100 MB), Blender checkpoints, temp videos & QA scratch
+campus/references/**/hunyuan_v36_2m_8k_raw.glb
+campus/references/**/colab_l4_*.glb
+campus/references/champion_work/
+campus/references/bakeoff_char01/
+campus/references/colab_3d_factory/
+campus/references/open_source_mocap/
+campus/references/champion_eval/reel_tmp/
+campus/references/champion_eval/skirt_diag*/
+campus/references/champion_eval/godot_live*/
+campus/references/champion_eval/godot_assets*.json
+campus/references/champion_eval/godot_import*.json
+campus/references/hero_*/rig_verify*/
+campus/references/hero_*/godot_verify*/
+campus/references/hero_*/preview_renders/
+campus/references/hero_female_v*/
+campus/references/hero_female_v4_gallery/
+*.blend
+*.avi
